@@ -10,6 +10,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
+        android:name=".AndroidDemoApplication"
         android:theme="@style/Theme.AndroidDemo"
         tools:targetApi="31">
         <activity
